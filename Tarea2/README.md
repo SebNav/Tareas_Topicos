@@ -4,8 +4,6 @@ Tópicos en Grandes Volúmenes de Datos. Sebastián Navarrete Caro.
 
 El informe está en `Tarea2_Topicos_informe.pdf`.
 
-El sketch de Cauchy de Indyk resume los paquetes por IP de destino de un intervalo en k números reales. Restando los sketches de dos intervalos y tomando la mediana del valor absoluto se estima el cambio total del tráfico, ‖a − b‖₁, sin guardar una tabla con todas las IPs. Se aplica a intervalos consecutivos de una misma traza (Actividad 2.1) y a la comparación entre días distintos (Actividad 2.2).
-
 ## Contenido de la carpeta
 
 ```
@@ -47,8 +45,6 @@ Versiones con que se generaron los resultados:
 | matplotlib | 3.10.6 |
 
 Para convertir las trazas se usa `pcap2bin` de la Tarea 1, que está en `../Tarea1/codigo_entregado/pcap2bin.cpp` dentro de este mismo repositorio.
-
-El modo de comparación entre días de `bin/exacto` usa unos 2 GiB de RAM y `actividad2_2_barridos.py` unos 5 GiB. Cada traza binaria ocupa unos 2,5 GB en disco.
 
 ## Trazas
 
