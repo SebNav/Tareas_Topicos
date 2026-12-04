@@ -3,6 +3,7 @@
 Tópicos en Grandes Volúmenes de Datos. Sebastián Navarrete Caro.
 
 El informe está en `Tarea2_Topicos_informe.pdf`.
+La presentación está en `Tarea2_Topicos_presentacion.pdf`.
 
 ## Contenido de la carpeta
 
